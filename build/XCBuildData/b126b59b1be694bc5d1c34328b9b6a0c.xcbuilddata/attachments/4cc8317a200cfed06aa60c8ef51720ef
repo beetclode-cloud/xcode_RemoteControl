@@ -1,0 +1,139 @@
+{
+  "" : {
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemote-primary.dia",
+    "emit-module-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemote-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemote-primary-emit-module.dia",
+    "pch" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemote-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemote-primary.swiftdeps"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/Components.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Components.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Components.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Components.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Components.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Components.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Components.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Components.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Components~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/ContentView.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/Haptics.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Haptics.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Haptics.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Haptics.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Haptics.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Haptics.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Haptics.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Haptics.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/Haptics~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/RemoteKey.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteKey.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteKey.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteKey.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteKey.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteKey.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteKey.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteKey.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteKey~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/RemoteViewModel.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteViewModel.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteViewModel.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteViewModel.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteViewModel.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteViewModel.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteViewModel.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteViewModel.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/RemoteViewModel~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/SamsungRemoteApp.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemoteApp.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemoteApp.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemoteApp.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemoteApp.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemoteApp.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemoteApp.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemoteApp.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungRemoteApp~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/SamsungTVClient.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungTVClient.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungTVClient.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungTVClient.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungTVClient.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungTVClient.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungTVClient.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungTVClient.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SamsungTVClient~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/SettingsView.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SettingsView.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SettingsView.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SettingsView.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SettingsView.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SettingsView.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SettingsView.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SettingsView.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/SettingsView~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/TVApp.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVApp.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVApp.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVApp.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVApp.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVApp.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVApp.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVApp.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVApp~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/TVDiscovery.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVDiscovery.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVDiscovery.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVDiscovery.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVDiscovery.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVDiscovery.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVDiscovery.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVDiscovery.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TVDiscovery~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/TrackpadView.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TrackpadView.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TrackpadView.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TrackpadView.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TrackpadView.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TrackpadView.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TrackpadView.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TrackpadView.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/TrackpadView~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/WakeOnLAN.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/WakeOnLAN.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/WakeOnLAN.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/WakeOnLAN.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/WakeOnLAN.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/WakeOnLAN.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/WakeOnLAN.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/WakeOnLAN.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/WakeOnLAN~partial.swiftmodule"
+  },
+  "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/fabiancampo/Dev_Claude/SamsungRemote/build/SamsungRemote.build/Debug-iphonesimulator/SamsungRemote.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}

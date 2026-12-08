@@ -1,0 +1,112 @@
+{
+  "source": "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/AppsEditorView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Apps del control",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quitadas",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 41
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quitar %@",
+        "location": {
+          "startingColumn": 49,
+          "startingLine": 30
+        }
+      },
+      {
+        "comment": "",
+        "key": "En el control",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 35
+        }
+      },
+      {
+        "comment": "",
+        "key": "Arrastra ≡ para cambiar el orden. Quitar una app no la desinstala del TV.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 37
+        }
+      },
+      {
+        "comment": "",
+        "key": "Poner %@",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Borrar",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 56
+        }
+      },
+      {
+        "comment": "",
+        "key": "Código de la app, p. ej. 3202502038731",
+        "location": {
+          "startingColumn": 35,
+          "startingLine": 65
+        }
+      },
+      {
+        "comment": "",
+        "key": "Agregar",
+        "location": {
+          "startingColumn": 36,
+          "startingLine": 71
+        }
+      },
+      {
+        "comment": "",
+        "key": "Agregar otra app",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Si una app instalada no aparece, busca su página en samsung.com (Apps para Smart TV): el código es el número que va tras «appId=» en la dirección. El nombre y el icono se traen solos.",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 83
+        }
+      },
+      {
+        "comment": "",
+        "key": "Listo",
+        "location": {
+          "startingColumn": 28,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Abierta",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 107
+        }
+      }
+    ]
+  },
+  "version": 1
+}

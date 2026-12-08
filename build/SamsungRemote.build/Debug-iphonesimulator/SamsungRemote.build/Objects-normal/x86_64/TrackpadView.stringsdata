@@ -1,0 +1,16 @@
+{
+  "source": "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/TrackpadView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Desliza para moverte\nToca para OK",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 28
+        }
+      }
+    ]
+  },
+  "version": 1
+}

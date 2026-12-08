@@ -1,0 +1,160 @@
+{
+  "source": "/Users/fabiancampo/Dev_Claude/SamsungRemote/SamsungRemote/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Ocultar volumen y reproducción",
+        "location": {
+          "startingColumn": 41,
+          "startingLine": 216
+        }
+      },
+      {
+        "comment": "",
+        "key": "Mostrar volumen y reproducción",
+        "location": {
+          "startingColumn": 77,
+          "startingLine": 216
+        }
+      },
+      {
+        "comment": "",
+        "key": "Reintentar",
+        "location": {
+          "startingColumn": 24,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Para encender el TV apagado, agrega su MAC en Ajustes.",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 114
+        }
+      },
+      {
+        "comment": "",
+        "key": "VOL",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 137
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cargando las apps del TV…",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 228
+        }
+      },
+      {
+        "comment": "",
+        "key": "Conecta el TV para ver sus apps.",
+        "location": {
+          "startingColumn": 56,
+          "startingLine": 229
+        }
+      },
+      {
+        "comment": "",
+        "key": "Abrir",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 250
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cerrar en el TV",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 254
+        }
+      },
+      {
+        "comment": "",
+        "key": "Cerrar todas las abiertas",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 259
+        }
+      },
+      {
+        "comment": "",
+        "key": "Quitar del control",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 263
+        }
+      },
+      {
+        "comment": "",
+        "key": "Editar apps…",
+        "location": {
+          "startingColumn": 43,
+          "startingLine": 266
+        }
+      },
+      {
+        "comment": "",
+        "key": "Editar apps",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 302
+        }
+      },
+      {
+        "comment": "",
+        "key": "Editar",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 295
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 440
+        }
+      },
+      {
+        "comment": "",
+        "key": "Volver",
+        "location": {
+          "startingColumn": 46,
+          "startingLine": 469
+        }
+      },
+      {
+        "comment": "",
+        "key": "Usar flechas",
+        "location": {
+          "startingColumn": 73,
+          "startingLine": 469
+        }
+      },
+      {
+        "comment": "",
+        "key": "Usar trackpad",
+        "location": {
+          "startingColumn": 90,
+          "startingLine": 469
+        }
+      },
+      {
+        "comment": "",
+        "key": "123",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 476
+        }
+      }
+    ]
+  },
+  "version": 1
+}
